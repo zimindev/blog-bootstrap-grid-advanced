@@ -1,0 +1,2 @@
+.photo-wall { columns: 3 260px; column-gap: 1rem; }
+.photo-wall > * { break-inside: avoid; margin-bottom: 1rem; }
